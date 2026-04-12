@@ -1,4 +1,4 @@
-const { Client } = require("pg");
+import { Client }from "pg";
 
 const client = new Client({
   host: process.env?.DB_HOST || "localhost",
@@ -25,6 +25,6 @@ async function dbClose() {
     console.log("Database Disconnected");
 }
 
-module.exports = {
-	dbConnect, dbClose
+export {
+	dbConnect, dbClose, client
 }

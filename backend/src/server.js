@@ -27,6 +27,6 @@ server.listen(3000, () => {
 
 
 
-module.exports = {
+export {
   app
 }
